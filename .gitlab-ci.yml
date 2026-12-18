@@ -1,0 +1,7 @@
+deploy:
+  image: node:22
+  resource_group: production
+  rules:
+    - if: $CI_COMMIT_BRANCH == "main"
+  script:
+    - npx -y @mapatacloud/code@0.3.3 deploy --yes
