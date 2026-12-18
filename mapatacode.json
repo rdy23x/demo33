@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 2,
+  "project": "demo-perso2",
+  "apps": [
+    {
+      "name": "web",
+      "path": "."
+    }
+  ],
+  "env": {
+    "required": [
+      "MESSAGE",
+      "SECRET_KEY",
+      "DATABASE_URL",
+      "AUTRE_REGLAGE"
+    ]
+  },
+  "host": "code-094a7b8a",
+  "databases": {
+    "postgresql": "provision"
+  },
+  "domains": {
+    "demo-perso2": "test1.monsrvcg.site"
+  }
+}
